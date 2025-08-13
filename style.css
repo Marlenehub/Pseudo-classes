@@ -1,0 +1,23 @@
+/* 1. Estilo para links */
+a:link {
+    color: #007BFF; /* cor de destaque */
+    font-weight: bold;
+    text-decoration: none;
+  }
+    .div1.hover 
+  a:visited {
+    color: #ff6600;
+    font-weight: normal; /* não em negrito */
+  }
+  
+  a:hover {
+    color: #339CFF; /* tonalidade mais clara */
+  }
+  
+  /* 2. Primeira letra do primeiro parágrafo do main */
+  main p:first-of-type::first-letter {
+    font-size: 3em;
+    font-weight: bold;
+    color: #ff6600;
+  }
+  
